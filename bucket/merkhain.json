@@ -1,19 +1,19 @@
 {
-    "version": "0.0.10",
+    "version": "0.0.11",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/merkhain/releases/releases/download/v0.0.10/merkhain_0.0.10_windows_amd64.zip",
+            "url": "https://github.com/merkhain/releases/releases/download/v0.0.11/merkhain_0.0.11_windows_amd64.zip",
             "bin": [
                 "merkhain.exe"
             ],
-            "hash": "9f4d6cbc0315e5b88ac0c5cc36a700ac339c42798be30c609114271379758b8c"
+            "hash": "a09453a6c227bcd195dcb9ee8b1689dfa1287a3b0321ef0083b6ef944c5b3dcb"
         },
         "arm64": {
-            "url": "https://github.com/merkhain/releases/releases/download/v0.0.10/merkhain_0.0.10_windows_arm64.zip",
+            "url": "https://github.com/merkhain/releases/releases/download/v0.0.11/merkhain_0.0.11_windows_arm64.zip",
             "bin": [
                 "merkhain.exe"
             ],
-            "hash": "1e98f44663bf0e49da88573d9bca43a29e8a2bafd87a46142a651e95cd4fb4a0"
+            "hash": "775aefadc294548492fe2d0a0fb87611c4157ea87752c77ccaa282394a242636"
         }
     },
     "homepage": "https://merkhain.com",
